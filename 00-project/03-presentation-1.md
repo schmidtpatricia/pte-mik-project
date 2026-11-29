@@ -39,6 +39,8 @@ Projektazonosító: 2026-LA-02
 - **Analitikai SQL és optimalizálás** (10+ komplex lekérdezés, Execution Plan, indexelés)
 - **Webes analitikai Dashboard** (reszponzív SPA, grafikonok, szűrők)
 
+---
+
 **Nincs benne a hatókörben:**
 - Élő mérkőzések valós idejű feldolgozása
 - Mérkőzéskimenetelt jósló gépi tanulási modellek
