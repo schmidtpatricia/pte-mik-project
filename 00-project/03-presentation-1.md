@@ -12,11 +12,6 @@ Projektazonosító: 2026-LA-02
 
 ---
 
-<!-- 2xl -->
-[prmd.atom-forge.eu/docs](https://prmd.atom-forge.eu/docs)
-
----
-
 ## Probléma
 
 - **Hatalmas, de nyersen átláthatatlan adatmennyiség:** a Riot API mérkőzésenként összetett, beágyazott JSON-t ad
