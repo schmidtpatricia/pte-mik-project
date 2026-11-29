@@ -34,12 +34,10 @@ Projektazonosító: 2026-LA-02
 
 **Benne van a hatókörben:**
 - **Aszinkron adatgyűjtés és Staging réteg** (24 órás API ablak, Rate Limit kezelés)
-- **Dimenzionális adattárház** (Csillag- vs. Hópehelyséma, hősök + régiók)
+- **Dimenzionális adattárház** (Csillag- vs. Hópehelyséma)
 - **Adattisztítás és historizálás** (ETL/ELT, duplikációszűrés, SCD)
-- **Analitikai SQL és optimalizálás** (10+ komplex lekérdezés, Execution Plan, indexelés)
+- **Analitikai SQL és optimalizálás** (10+ lekérdezés, Execution Plan, indexelés)
 - **Webes analitikai Dashboard** (reszponzív SPA, grafikonok, szűrők)
-
----
 
 **Nincs benne a hatókörben:**
 - Élő mérkőzések valós idejű feldolgozása
